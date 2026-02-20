@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Project Manager Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>PM Dashboard</h2>
+    <nav>
+      <a href="#" class="active">Dashboard</a>
+    </nav>
+    <button id="themeToggle">Toggle Theme</button>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <h1>Project Manager</h1>
+    </header>
+
+    <!-- KPI Cards -->
+    <section class="kpis">
+      <div class="card">
+        <h3>Total Projects</h3>
+        <p id="totalProjects">0</p>
+      </div>
+      <div class="card">
+        <h3>Total Tasks</h3>
+        <p id="totalTasks">0</p>
+      </div>
+      <div class="card">
+        <h3>Completed Tasks</h3>
+        <p id="completedTasks">0</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section>
+      <h2>Add Project</h2>
+      <input type="text" id="projectInput" placeholder="Project name">
+      <button onclick="addProject()">Add</button>
+      <ul id="projectList"></ul>
+    </section>
+
+    <!-- Tasks -->
+    <section>
+      <h2>Add Task</h2>
+      <select id="projectSelect"></select>
+      <input type="text" id="taskInput" placeholder="Task name">
+      <button onclick="addTask()">Add</button>
+      <ul id="taskList"></ul>
+    </section>
+
+    <!-- Charts -->
+    <section class="charts">
+      <div class="chart-card">
+        <h3>Tasks per Project</h3>
+        <canvas id="barChart"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>Task Completion</h3>
+        <canvas id="lineChart"></canvas>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
